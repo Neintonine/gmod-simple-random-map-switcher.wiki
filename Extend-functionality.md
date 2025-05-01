@@ -2,7 +2,7 @@
 The random method defines, how a map is chosen. So this offers you to change the result dramatically.
 
 For this, you simply need to create a lua-file under `garrysmod/lua/server/srms/random_methods/<YOUR_METHOD_NAME>.lua`.
-The file needs to have a global object called `SRMS_RandomMethod` with the function `SRMS_RandomMethopd.getRandomMap()`.
+The file needs to have a global object called `SRMS_RandomMethod` with the function `SRMS_RandomMethod.getRandomMap()`.
 
 To get started, you can copy the following file:
 ```lua
