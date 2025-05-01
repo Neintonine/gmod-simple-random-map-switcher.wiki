@@ -1,4 +1,4 @@
-## Server Commands
+# Server Commands
 These are commands only avaliable to the server or the player, that hosts the game
 
 - `srms_getnextmap`
