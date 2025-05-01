@@ -8,8 +8,8 @@ The priority goes from top to bottom. The top being the first, that get override
 
 - Addon-Server-Defaults
 - Addon-Gamemode-Defaults
-- Server-Configuration: `garrysmod/cfg/rms-config.json`
-- Gamemode-Configuration: `garrysmod/gamemodes/<GAMEMODE>/cfg/rms-config.json`
+- Server-Configuration: `garrysmod/cfg/srms-config.json`
+- Gamemode-Configuration: `garrysmod/gamemodes/<GAMEMODE>/cfg/srms-config.json`
 
 ## Values
 
