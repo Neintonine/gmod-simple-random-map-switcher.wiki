@@ -3,7 +3,7 @@ Configurations exists in two places.
 - First, there is the server configuration. This defines, whats the general usage should be and is applied to any gamemode (that is allowed to use this addon).
 - Secondly, there is the gamemode configuration. That allows more control, how the addon should be used for this gamemode.
 
-## Priority
+# Priority
 The priority goes from top to bottom. The top being the first, that get overriden.
 
 - Addon-Server-Defaults
@@ -11,7 +11,7 @@ The priority goes from top to bottom. The top being the first, that get override
 - Server-Configuration: `garrysmod/cfg/srms-config.json`
 - Gamemode-Configuration: `garrysmod/gamemodes/<GAMEMODE>/cfg/srms-config.json`
 
-## Values
+# Values
 
 - gamemodes
   * This defines, which gamemodes should be affected by this addon. This will not add the functionality at all, when the gamemode is not included. 
@@ -19,7 +19,7 @@ The priority goes from top to bottom. The top being the first, that get override
     This is only usable in the server configuration. Otherwise, it has no effect.
   * Default: `false`
 
-### Randomizer
+## Randomizer
 - map_prefixes
   * This allows for custom gamemodes to add own prefixes or to add more prefixes to existing maps.
   * Example for TTT to add CS maps: `["ttt", "de"]`
@@ -35,7 +35,7 @@ The priority goes from top to bottom. The top being the first, that get override
   + If set `true`, this will only perform the randomization once per loaded map, afterwards it will always use that.
   + Default: `false`
 
-### Technical
+## Technical
 - override_next_map
   - This will override the functions "game.GetMapNext" and "game.LoadNextMap" to add its functionality. This may simplify intergrations to some gamemodes, while the other may not expect the change.
   - Default: `false`
@@ -50,7 +50,7 @@ The priority goes from top to bottom. The top being the first, that get override
     + 4: DEBUG - Logs everything above and also verious info about the system.
   - Default: `2`
 
-## Example Configuration
+# Example Configuration
 ```json
 {
   "log_verbosity": 1,
