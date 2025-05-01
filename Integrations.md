@@ -20,3 +20,5 @@ When you do, you can use the `SRMS_MapLoader.GetNextMap()` function to get the n
 You got a gamemode, that doesn't have a integration build in and found a way to add one and want to share it? Fantastic! 
 
 Either open a pull request to add it into the repo or open an issue, if you don't feel like integrating it yourself.
+
+If your integration is larger, so you need/want it to be a seperate workshop-item feel free to open a issue, so we can update the list of supported gamemodes.
